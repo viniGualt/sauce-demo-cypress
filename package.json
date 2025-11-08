@@ -1,0 +1,14 @@
+{
+  "name": "sauce-demo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cypress open"
+  },
+  "author": "Vinicius Gualtieri",
+  "license": "MIT",
+  "description": "",
+  "devDependencies": {
+    "cypress": "^15.6.0"
+  }
+}
